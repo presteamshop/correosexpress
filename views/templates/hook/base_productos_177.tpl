@@ -1879,13 +1879,17 @@ return precio;
 
     function showSelectedInfo(response) {
 
-        var btnWithSearch = "<div id='contenedor_producto'> " +
+        var literal = "{l s='Buscar' mod='correosexpress'}",
+
+            btnWithSearch = "<div id='contenedor_producto'> " +
 
                                 "<br>" +
 
                                 "<b id='texto_producto'>%dir%</b>" +
 
                                 "<br/>" +
+
+                                "<button class='CEX-btn CEX-button-blue mt-2' id='botonBuscador'>" + literal + "</button>" +
 
                             "</div>",
 

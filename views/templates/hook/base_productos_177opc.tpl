@@ -462,7 +462,11 @@
 
                 deliveryOption.parent().parent().children('div.carrier-item-content > div.delivery-detail'),
 
-                deliveryOption.parent().parent().children('label ').children('div').children('div')
+                deliveryOption.parent().parent().children('label ').children('div').children('div'),
+
+                $('input.delivery_option_radio.not_uniform:checked').closest('.delivery-option').find('.delivery-detail'),
+
+                $('input.delivery_option_radio.not_uniform:checked').closest('.carrier-item-content').find('.delivery-detail')
 
             ],
 
@@ -1644,13 +1648,17 @@
 
     function showSelectedInfo(response) {
 
-        var btnWithSearch = "<div id='contenedor_producto'> " +
+        var literal = "{l s='Buscar' mod='correosexpress'}",
+
+            btnWithSearch = "<div id='contenedor_producto'> " +
 
                 "<br>" +
 
                 "<b id='texto_producto'>%dir%</b>" +
 
                 "<br/>" +
+
+                "<button class='CEX-btn CEX-button-blue mt-2' id='botonBuscador'>" + literal + "</button>" +
 
                 "</div>",
 

@@ -1062,7 +1062,7 @@ class CorreosExpress extends Module
 
             if (Module::isInstalled('onepagecheckoutps') && Module::isEnabled('onepagecheckoutps')) {
 
-                $this->_html = $this->display(__FILE__, 'entrega_oficina_17opc.tpl');
+                $this->_html = $this->display(__FILE__, 'base_productos_177opc.tpl');
 
             } else {
 
