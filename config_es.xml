@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>correosexpress</name>
+    <displayName><![CDATA[CorreosExpress -  Gesti&oacute;n de env&iacute;os - Etiquetas]]></displayName>
+    <version><![CDATA[5.4.6]]></version>
+    <description><![CDATA[M&oacute;dulo para la gesti&oacute;n de env&iacute;os y sincronizaci&oacute;n con CorreosExpress, grabaci&oacute;n masiva de env&iacute;os, versi&oacute;n Multi Center.]]></description>
+    <author><![CDATA[IT Department]]></author>
+    <tab><![CDATA[shipping_logistics]]></tab>
+	<confirmUninstall><![CDATA[¿Estas seguro que quieres desinstalar el módulo de CorreosExpress?]]></confirmUninstall>
+    <is_configurable>1</is_configurable>
+    <need_instance>1</need_instance>
+</module>

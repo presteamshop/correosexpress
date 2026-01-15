@@ -1,0 +1,145 @@
+#main .menu li#maintab-AdminCorreosExpress .icon-AdminCorreosExpress{  
+  background:url('../img/favicon.ico') no-repeat right center;
+  background-size: 95%;
+  height:14px;
+}
+#main .menu > li#maintab-AdminCorreosExpress > a {
+  background: #002e6d;
+  color: #d2dce5;
+}
+#main .menu li#maintab-AdminCorreosExpress.hover .submenu li a{
+  background: #d2dce5;    
+}
+#main .menu li#maintab-AdminCorreosExpress .menu-top:hover img,
+#main .menu li#maintab-AdminCorreosExpress .opensub>a.menu-top img,
+#main .menu li#maintab-AdminCorreosExpress>a.menu-top:focus img {
+    -webkit-filter: none;
+    filter: none;
+}
+ul#main .menu li#maintab-AdminCorreosExpress.has_submenu a:after,
+ul#main .menu>li#maintab-AdminCorreosExpress.active>a.active:after {
+    border-right-color: #ffcd00;
+}
+  /*#main .menu li#maintab-AdminCorreosExpress.has_submenu {
+    border-right-color: #f10043;
+}*/
+#main .menu li#maintab-AdminCorreosExpress.has_submenu.has_submenu {
+    background: #00457d;
+    color: #d2dce5;
+}
+#main .menu li#maintab-AdminCorreosExpress.has_submenu.has_submenu img {
+    -webkit-filter: none;
+    filter: none;
+}
+#main .menu li#maintab-AdminCorreosExpress.has_submenu:focus .submenu,
+#main .menu li#maintab-AdminCorreosExpress.has_submenu .submenu,
+#main .menu li#maintab-AdminCorreosExpress.has_submenu .submenu.sub-open {
+    background: #d2dce5;
+}
+#main .menu > li#maintab-AdminCorreosExpress .submenu a {
+    color: #00457d;
+}
+#main .menu > li#maintab-AdminCorreosExpress .submenu a:hover,
+#main .menu > li#maintab-AdminCorreosExpress .submenu a:focus {
+    color: #002e6d;
+    font-weight: bold;
+}
+#main .menu li#maintab-AdminCorreosExpress .opensub .submenu li.active a,
+#main .menu li#maintab-AdminCorreosExpress .submenu li.active,
+#main .menu li#maintab-AdminCorreosExpress .submenu li.active a,
+#main .menu li#maintab-AdminCorreosExpress .submenu li.active a:focus,
+#main .menu li#maintab-AdminCorreosExpress .submenu li.active a:hover,
+#main .menu li#maintab-AdminCorreosExpress.has_submenu:focus .submenu li.active a {
+  color: #002e6d;
+  font-weight: bold;
+}
+#main .menu li#maintab-AdminCorreosExpress.active a.title, #main .menu li#maintab-AdminCorreosExpress.maintab.active li.active a.title {
+  border-right: 0px solid #ffcd00;
+}
+#main .menu li#maintab-AdminCorreosExpress.maintab.hover:before {
+  content: "";
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 8px 10px 8px 0;
+  border-color: transparent #ffcd00 transparent transparent;
+  background-color: transparent;
+  margin-top: 6px;
+  position: absolute;
+  z-index: 1;
+  right: 0;
+}
+#nav-sidebar ul.menu li.maintab.hover ul.submenu {
+  position: absolute;
+  display: block;
+  width: 200px;
+  top: 0;
+  z-index: 600;
+  left: 210px;
+}
+#nav-sidebar ul.menu li.maintab.hover ul.submenu li a{
+  padding-left:50px;
+}
+
+@media (min-height: 850px){
+  #nav-sidebar ul.menu li#maintab-AdminCorreosExpress.has_submenu.active ul.submenu {     
+    margin-left: 0px;   
+    border-left:0px;   
+  }
+  #main .menu li#maintab-AdminCorreosExpress.has_submenu:focus .submenu,
+  #main .menu li#maintab-AdminCorreosExpress.has_submenu .submenu,
+  #main .menu li#maintab-AdminCorreosExpress.has_submenu .submenu.sub-open {
+    background:none;      
+  }
+  #nav-sidebar ul.menu li#maintab-AdminCorreosExpress.active ul.submenu li {     
+    padding-left:35px;  
+    background:#ccd3da; 
+    color: #00457d;   
+  }
+  #main .menu > li#maintab-AdminCorreosExpress .submenu a {
+    color: #00457d;
+    background: #ccd3da;
+  }
+  #main .menu > li#maintab-AdminCorreosExpress.active .submenu li:hover,
+  #main .menu > li#maintab-AdminCorreosExpress.active .submenu li:hover a,
+  #main .menu > li#maintab-AdminCorreosExpress.active .submenu a:hover,
+  #main .menu li#maintab-AdminCorreosExpress.active .opensub .submenu li.active a,
+  #main .menu li#maintab-AdminCorreosExpress.active .submenu li.active,
+  #main .menu li#maintab-AdminCorreosExpress.active .submenu li.active a,
+  #main .menu li#maintab-AdminCorreosExpress.active .submenu li.active a:focus,
+  #main .menu li#maintab-AdminCorreosExpress.active .submenu li.active a:hover,
+  #main .menu li#maintab-AdminCorreosExpress.has_submenu.active:focus .submenu li.active a {
+    color: #fff;
+    background: #00457d;
+  }
+  #nav-sidebar ul.menu li.maintab.active a.title, #nav-sidebar ul.menu li.maintab.active li.active a.title {
+    border-right: 0px solid #ffcd00;
+  }
+  #main .menu li#maintab-AdminCorreosExpress.submenu li:first-child{
+    border-top:1px solid #ccc;
+  }
+  #main .menu li#maintab-AdminCorreosExpress{
+    border-left: 1px solid #ffcd00;
+  }
+  #main .menu li#maintab-AdminCorreosExpress .submenu li:before{    
+    position:absolute;
+    top:33%;
+    left:25px;
+    font: normal normal normal 14px/1 FontAwesome;
+    font-size: inherit;
+    text-rendering: auto;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transform: translate(0, 0);
+    content:"\f054";
+    z-index:9;
+    color:#00457d;
+  }  
+  #main .menu li#maintab-AdminCorreosExpress .submenu li:hover:before,
+  #main .menu li#maintab-AdminCorreosExpress .submenu li.active:before{
+    color: #fff;    
+  }
+  #main .menu li#maintab-AdminCorreosExpress .submenu li{
+    position:relative;
+  }
+}

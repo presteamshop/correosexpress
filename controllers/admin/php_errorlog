@@ -1,0 +1,43 @@
+[13-Mar-2025 12:03:44 Europe/Paris] PHP Fatal error:  Uncaught ArgumentCountError: Too few arguments to function AdminRestController::getAvailableDisashopRest(), 5 passed in /home/customer/www/taxitaxi.es/public_html/modules/correosexpress/controllers/admin/AdminRestController.php on line 3616 and exactly 6 expected in /home/customer/www/taxitaxi.es/public_html/modules/correosexpress/controllers/admin/AdminRestController.php:3752
+Stack trace:
+#0 /home/customer/www/taxitaxi.es/public_html/modules/correosexpress/controllers/admin/AdminRestController.php(3616): AdminRestController->getAvailableDisashopRest('4250', 1, 1, 1, 12)
+#1 /home/customer/www/taxitaxi.es/public_html/modules/correosexpress/controllers/admin/index.php(80): AdminRestController->searchProductoRest()
+#2 /home/customer/www/taxitaxi.es/public_html/modules/correosexpress/controllers/admin/index.php(354): Routes->newRoutes()
+#3 {main}
+  thrown in /home/customer/www/taxitaxi.es/public_html/modules/correosexpress/controllers/admin/AdminRestController.php on line 3752
+[13-Mar-2025 12:04:00 Europe/Paris] PHP Fatal error:  Uncaught ArgumentCountError: Too few arguments to function AdminRestController::getAvailableDisashopRest(), 5 passed in /home/customer/www/taxitaxi.es/public_html/modules/correosexpress/controllers/admin/AdminRestController.php on line 3616 and exactly 6 expected in /home/customer/www/taxitaxi.es/public_html/modules/correosexpress/controllers/admin/AdminRestController.php:3752
+Stack trace:
+#0 /home/customer/www/taxitaxi.es/public_html/modules/correosexpress/controllers/admin/AdminRestController.php(3616): AdminRestController->getAvailableDisashopRest('4250', 1, 1, 1, 12)
+#1 /home/customer/www/taxitaxi.es/public_html/modules/correosexpress/controllers/admin/index.php(80): AdminRestController->searchProductoRest()
+#2 /home/customer/www/taxitaxi.es/public_html/modules/correosexpress/controllers/admin/index.php(354): Routes->newRoutes()
+#3 {main}
+  thrown in /home/customer/www/taxitaxi.es/public_html/modules/correosexpress/controllers/admin/AdminRestController.php on line 3752
+[14-Mar-2025 09:34:27 Europe/Paris] PHP Fatal error:  Uncaught ArgumentCountError: Too few arguments to function AdminRestController::getAvailableDisashopRest(), 5 passed in /home/customer/www/taxitaxi.es/public_html/modules/correosexpress/controllers/admin/AdminRestController.php on line 3616 and exactly 6 expected in /home/customer/www/taxitaxi.es/public_html/modules/correosexpress/controllers/admin/AdminRestController.php:3752
+Stack trace:
+#0 /home/customer/www/taxitaxi.es/public_html/modules/correosexpress/controllers/admin/AdminRestController.php(3616): AdminRestController->getAvailableDisashopRest('41006', 1, 1, 1, 12)
+#1 /home/customer/www/taxitaxi.es/public_html/modules/correosexpress/controllers/admin/index.php(80): AdminRestController->searchProductoRest()
+#2 /home/customer/www/taxitaxi.es/public_html/modules/correosexpress/controllers/admin/index.php(354): Routes->newRoutes()
+#3 {main}
+  thrown in /home/customer/www/taxitaxi.es/public_html/modules/correosexpress/controllers/admin/AdminRestController.php on line 3752
+[14-Mar-2025 09:34:46 Europe/Paris] PHP Fatal error:  Uncaught ArgumentCountError: Too few arguments to function AdminRestController::getAvailableDisashopRest(), 5 passed in /home/customer/www/taxitaxi.es/public_html/modules/correosexpress/controllers/admin/AdminRestController.php on line 3616 and exactly 6 expected in /home/customer/www/taxitaxi.es/public_html/modules/correosexpress/controllers/admin/AdminRestController.php:3752
+Stack trace:
+#0 /home/customer/www/taxitaxi.es/public_html/modules/correosexpress/controllers/admin/AdminRestController.php(3616): AdminRestController->getAvailableDisashopRest('41006', 1, 1, 1, 12)
+#1 /home/customer/www/taxitaxi.es/public_html/modules/correosexpress/controllers/admin/index.php(80): AdminRestController->searchProductoRest()
+#2 /home/customer/www/taxitaxi.es/public_html/modules/correosexpress/controllers/admin/index.php(354): Routes->newRoutes()
+#3 {main}
+  thrown in /home/customer/www/taxitaxi.es/public_html/modules/correosexpress/controllers/admin/AdminRestController.php on line 3752
+[18-Mar-2025 12:35:28 Europe/Paris] PHP Parse error:  syntax error in /home/customer/www/taxitaxi.es/public_html/modules/correosexpress/controllers/admin/AdminAjaxController.php on line 347
+[18-Mar-2025 12:35:28 Europe/Paris] PHP Parse error:  syntax error in /home/customer/www/taxitaxi.es/public_html/modules/correosexpress/controllers/admin/AdminAjaxController.php on line 347
+[18-Mar-2025 12:35:28 Europe/Paris] PHP Parse error:  syntax error in /home/customer/www/taxitaxi.es/public_html/modules/correosexpress/controllers/admin/AdminAjaxController.php on line 347
+[18-Mar-2025 12:35:37 Europe/Paris] PHP Parse error:  syntax error in /home/customer/www/taxitaxi.es/public_html/modules/correosexpress/controllers/admin/AdminAjaxController.php on line 347
+[18-Mar-2025 12:35:37 Europe/Paris] PHP Parse error:  syntax error in /home/customer/www/taxitaxi.es/public_html/modules/correosexpress/controllers/admin/AdminAjaxController.php on line 347
+[18-Mar-2025 12:35:37 Europe/Paris] PHP Parse error:  syntax error in /home/customer/www/taxitaxi.es/public_html/modules/correosexpress/controllers/admin/AdminAjaxController.php on line 347
+[18-Mar-2025 16:29:28 Europe/Paris] PHP Fatal error:  Uncaught Error: Call to a member function get() on null in /home/customer/www/taxitaxi.es/public_html/classes/controller/Controller.php:816
+Stack trace:
+#0 /home/customer/www/taxitaxi.es/public_html/classes/controller/FrontController.php(554): ControllerCore->get('prestashop.core...')
+#1 /home/customer/www/taxitaxi.es/public_html/classes/controller/FrontController.php(538): FrontControllerCore->buildFrontEndObject(Array)
+#2 /home/customer/www/taxitaxi.es/public_html/classes/controller/FrontController.php(569): FrontControllerCore->assignGeneralPurposeVariables()
+#3 /home/customer/www/taxitaxi.es/public_html/controllers/front/PageNotFoundController.php(45): FrontControllerCore->initContent()
+#4 /home/customer/www/taxitaxi.es/public_html/classes/controller/Controller.php(319): PageNotFoundControllerCore->initContent()
+#5 /home/customer/www/taxitaxi.es/public_html/modules/correosexpress/controllers/admin/index.php(347): ControllerCore->run()
+#6 /home/customer/www/taxitaxi.es/public_html/modules/correosexpress/co in /home/customer/www/taxitaxi.es/public_html/classes/controller/Controller.php on line 816
